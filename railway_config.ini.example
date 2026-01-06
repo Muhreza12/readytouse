@@ -1,0 +1,19 @@
+[railway]
+# Railway PostgreSQL Configuration
+# Copy this file to railway_config.ini and fill in your credentials
+
+# Get these values from your Railway PostgreSQL service
+# Dashboard -> Your Project -> PostgreSQL -> Connect
+
+host = your-railway-host.railway.app
+port = 5432
+database = railway
+user = postgres
+password = your-password-here
+
+# Example:
+# host = containers-us-west-123.railway.app
+# port = 5432
+# database = railway
+# user = postgres
+# password = ABCdef123456XYZ
